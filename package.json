@@ -1,0 +1,14 @@
+{
+  "name": "reachability-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Test project that makes every reachability_detail field get a value",
+  "scripts": {
+    "start": "parcel src/index.html",
+    "build": "parcel build src/index.html"
+  },
+  "dependencies": {
+    "lodash": "4.17.20",
+    "minimist": "1.2.5"
+  }
+}

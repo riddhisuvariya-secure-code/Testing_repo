@@ -1,0 +1,17 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://example.com/vex/reachability-demo-2026-12-01",
+  "author": "reachability-demo maintainers",
+  "timestamp": "2026-12-01T00:00:00Z",
+  "version": 1,
+  "statements": [
+    {
+      "@id": "https://example.com/vex/reachability-demo-2026-12-01#lodash-template",
+      "vulnerability": { "name": "CVE-2021-23337", "id": "CVE-2021-23337" },
+      "products": [{ "@id": "pkg:npm/reachability-demo@1.0.0" }],
+      "status": "not_affected",
+      "justification": "vulnerable_code_cannot_be_controlled_by_adversary",
+      "impact_statement": "_.template is only called with a hard-coded template string; user input is passed as data, never as the template or options.variable."
+    }
+  ]
+}
